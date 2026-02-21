@@ -9,6 +9,14 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     });
 
+
+    // Parallax Effect for Background
+    window.addEventListener('scroll', () => {
+        const scrolled = window.pageYOffset;
+        const mesh = document.querySelector('.mesh-gradient');
+        mesh.style.transform = `translateY(${scrolled * 0.3}px)`;
+    });
+
     // Reveal on Scroll
     const observerOptions = {
         threshold: 0.1
